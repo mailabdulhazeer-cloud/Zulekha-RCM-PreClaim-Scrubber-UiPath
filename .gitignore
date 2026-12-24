@@ -1,0 +1,9 @@
+.local/
+.settings/
+.tmh/
+.screenshots/
+*.nupkg
+*.xlsx
+*.xls
+*.csv
+Output/
