@@ -1,0 +1,6 @@
+claim_reference,service_code,diagnosis_code,prior_approval_reference,approved_amount,claimed_amount
+SYN-001,SVC-100,DX-100,APR-100,500,500
+SYN-002,SVC-101,,APR-101,300,300
+SYN-003,SVC-102,DX-102,,450,450
+SYN-004,SVC-103,DX-103,APR-103,400,650
+SYN-001,SVC-100,DX-100,APR-100,500,500

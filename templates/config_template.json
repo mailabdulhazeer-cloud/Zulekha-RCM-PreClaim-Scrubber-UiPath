@@ -1,0 +1,7 @@
+{
+  "queue_name": "<ORCHESTRATOR_QUEUE_NAME>",
+  "input_folder": "<INPUT_FOLDER_PATH>",
+  "output_folder": "<OUTPUT_FOLDER_PATH>",
+  "exception_folder": "<EXCEPTION_FOLDER_PATH>",
+  "log_level": "Info"
+}
