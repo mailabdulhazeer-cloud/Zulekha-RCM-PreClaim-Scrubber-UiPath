@@ -1,4 +1,6 @@
 .local/
+.objects/
+.entities/
 .settings/
 .tmh/
 .screenshots/
@@ -6,4 +8,8 @@
 *.xlsx
 *.xls
 *.csv
+!templates/sample_input_schema.csv
 Output/
+data/raw/
+data/real/
+*.log
